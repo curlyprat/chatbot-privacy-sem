@@ -1,0 +1,204 @@
+This is lavaan 0.7-2
+lavaan is FREE software! Please report any bugs.
+Warning message:
+package ‘lavaan’ was built under R version 4.6.1 
+Warning message:
+lavaan->lav_object_post_check():  
+   covariance matrix of latent variables is not positive definite ; use 
+   lavInspect(fit, "cov.lv") to investigate. 
+Warning messages:
+1: lavaan->lav_object_post_check():  
+   covariance matrix of latent variables is not positive definite ; use 
+   lavInspect(fit, "cov.lv") to investigate. 
+2: lavaan->lav_object_post_check():  
+   covariance matrix of latent variables is not positive definite ; use 
+   lavInspect(fit, "cov.lv") to investigate. 
+                chisq.scaled df.scaled pvalue.scaled cfi.scaled tli.scaled
+M1_one_factor       3922.708       350             0      0.773      0.755
+M2_worry_one        1563.067       344             0      0.923      0.915
+M3_worry_four       1190.819       329             0      0.945      0.937
+M4_second_order     1301.284       340             0      0.939      0.932
+M4r_r_equals_1      2667.393       341             0      0.852      0.836
+M5_final            1145.103       338             0      0.949      0.943
+                rmsea.scaled rmsea.ci.lower.scaled rmsea.ci.upper.scaled  srmr
+M1_one_factor          0.156                 0.151                 0.160 0.152
+M2_worry_one           0.092                 0.087                 0.096 0.092
+M3_worry_four          0.079                 0.074                 0.084 0.076
+M4_second_order        0.082                 0.077                 0.087 0.085
+M4r_r_equals_1         0.127                 0.123                 0.132 0.120
+M5_final               0.075                 0.071                 0.080 0.079
+
+--- M2 (one worry factor) vs M3 (four data-type factors) ---
+
+Scaled and Shifted Chi-Squared Difference Test (method = “satorra.2000”)
+
+lavaan->lavTestLRT():  
+   lavaan NOTE: The “Chisq” column contains standard test statistics, not the 
+   robust test that should be reported per model. A robust difference test is 
+   a function of two standard (not robust) statistics.
+
+                    Df AIC BIC  Chisq Chisq diff   RMSEA Df diff Pr(>Chisq)    
+fits$M3_worry_four 329         1000.8                                          
+fits$M2_worry_one  344         1522.4     277.18 0.28289      15  < 2.2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+--- M1 (single concern factor) vs M2 ---
+
+Scaled and Shifted Chi-Squared Difference Test (method = “satorra.2000”)
+
+lavaan->lavTestLRT():  
+   lavaan NOTE: The “Chisq” column contains standard test statistics, not the 
+   robust test that should be reported per model. A robust difference test is 
+   a function of two standard (not robust) statistics.
+
+                    Df AIC BIC  Chisq Chisq diff RMSEA Df diff Pr(>Chisq)    
+fits$M2_worry_one  344         1522.4                                        
+fits$M1_one_factor 350         5168.7     481.39 1.199       6  < 2.2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+--- M4 vs M4r (COLL-WORRY correlation = 1) ---
+
+Scaled and Shifted Chi-Squared Difference Test (method = “satorra.2000”)
+
+lavaan->lavTestLRT():  
+   lavaan NOTE: The “Chisq” column contains standard test statistics, not the 
+   robust test that should be reported per model. A robust difference test is 
+   a function of two standard (not robust) statistics.
+
+                      Df AIC BIC  Chisq Chisq diff  RMSEA Df diff Pr(>Chisq)
+fits$M4_second_order 340         1214.0                                     
+fits$M4r_r_equals_1  341         3052.3     184.87 2.0865       1  < 2.2e-16
+                        
+fits$M4_second_order    
+fits$M4r_r_equals_1  ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+--- M3 (four correlated worry factors) vs M4 (second-order) ---
+
+Scaled and Shifted Chi-Squared Difference Test (method = “satorra.2000”)
+
+lavaan->lavTestLRT():  
+   lavaan NOTE: The “Chisq” column contains standard test statistics, not the 
+   robust test that should be reported per model. A robust difference test is 
+   a function of two standard (not robust) statistics.
+
+                      Df AIC BIC  Chisq Chisq diff   RMSEA Df diff Pr(>Chisq)
+fits$M3_worry_four   329         1000.8                                      
+fits$M4_second_order 340         1214.0     113.18 0.20869      11  < 2.2e-16
+                        
+fits$M3_worry_four      
+fits$M4_second_order ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+--- M4 vs M5 (added two error covariances) ---
+
+Scaled and Shifted Chi-Squared Difference Test (method = “satorra.2000”)
+
+lavaan->lavTestLRT():  
+   lavaan NOTE: The “Chisq” column contains standard test statistics, not the 
+   robust test that should be reported per model. A robust difference test is 
+   a function of two standard (not robust) statistics.
+
+                      Df AIC BIC  Chisq Chisq diff   RMSEA Df diff Pr(>Chisq)
+fits$M5_final        338         1028.9                                      
+fits$M4_second_order 340         1214.0      108.8 0.46583       2  < 2.2e-16
+                        
+fits$M5_final           
+fits$M4_second_order ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Error covariances (standardized):
+   est.std ci.lower ci.upper
+33   0.665    0.581    0.748
+34   0.781    0.641    0.922
+
+Warnings / convergence: TRUE 
+     lhs   rhs est.std    se pvalue ci.lower ci.upper
+1   COLL coll1   0.921 0.013      0    0.895    0.948
+2   COLL coll2   0.791 0.026      0    0.739    0.843
+3   COLL coll3   0.879 0.016      0    0.848    0.911
+4   COLL coll4   0.837 0.021      0    0.796    0.879
+5   CTRL ctrl1   0.741 0.036      0    0.670    0.813
+6   CTRL ctrl2   0.777 0.038      0    0.703    0.850
+7    AWA  awa1   0.809 0.036      0    0.739    0.880
+8    AWA  awa2   0.849 0.035      0    0.781    0.918
+9   W_ID w_id1   0.716 0.038      0    0.641    0.790
+10  W_ID w_id2   0.596 0.049      0    0.500    0.693
+11  W_ID w_id3   0.790 0.024      0    0.742    0.838
+12  W_ID w_id4   0.874 0.023      0    0.830    0.919
+13  W_ID w_id5   0.646 0.035      0    0.577    0.715
+14  W_LH w_lh1   0.893 0.014      0    0.867    0.920
+15  W_LH w_lh2   0.893 0.013      0    0.867    0.919
+16  W_LH w_lh3   0.862 0.016      0    0.830    0.894
+17  W_LH w_lh4   0.826 0.020      0    0.786    0.866
+18  W_LH w_lh5   0.803 0.021      0    0.763    0.843
+19  W_PE w_pe1   0.804 0.023      0    0.759    0.850
+20  W_PE w_pe2   0.860 0.016      0    0.829    0.891
+21  W_PE w_pe3   0.867 0.025      0    0.818    0.915
+22  W_PE w_pe4   0.792 0.023      0    0.747    0.837
+23  W_PE w_pe5   0.847 0.017      0    0.813    0.880
+24  W_SO w_so1   0.843 0.018      0    0.808    0.879
+25  W_SO w_so2   0.735 0.027      0    0.683    0.788
+26  W_SO w_so3   0.850 0.018      0    0.816    0.885
+27  W_SO w_so4   0.813 0.025      0    0.763    0.862
+28  W_SO w_so5   0.740 0.026      0    0.688    0.792
+29 WORRY  W_ID   0.915 0.020      0    0.876    0.955
+30 WORRY  W_LH   0.895 0.014      0    0.868    0.923
+31 WORRY  W_PE   0.940 0.013      0    0.915    0.965
+32 WORRY  W_SO   0.956 0.011      0    0.934    0.978
+      lhs   rhs est.std ci.lower ci.upper pvalue
+33  w_id1 w_id2   0.665    0.581    0.748      0
+34  w_lh2 w_pe2   0.781    0.641    0.922      0
+198  COLL  CTRL   0.541    0.457    0.625      0
+199  COLL   AWA   0.621    0.545    0.696      0
+200  COLL WORRY   0.515    0.435    0.595      0
+201  CTRL   AWA   0.787    0.713    0.861      0
+202  CTRL WORRY   0.230    0.123    0.338      0
+203   AWA WORRY   0.284    0.176    0.391      0
+   lhs omega
+1  AWA 0.815
+2 COLL 0.918
+3 CTRL 0.731
+4 W_ID 0.849
+5 W_LH 0.932
+6 W_PE 0.920
+7 W_SO 0.897
+      lhs op   rhs      mi sepc.all
+273  COLL =~ w_id2 137.690    0.444
+325   AWA =~ w_id2 135.310    0.424
+855  W_ID ~~ WORRY 130.973   -1.042
+299  CTRL =~ w_id2 121.506    0.422
+840  COLL ~~  W_ID  85.610    0.466
+324   AWA =~ w_id1  76.724    0.311
+272  COLL =~ w_id1  75.319    0.314
+298  CTRL =~ w_id1  71.527    0.312
+856  W_LH ~~  W_PE  60.596    0.975
+381  W_LH =~ w_pe2  52.766    0.665
+839 w_so4 ~~ w_so5  48.444    0.568
+340   AWA =~ w_so2  46.967    0.223
+848   AWA ~~  W_ID  43.928    0.542
+314  CTRL =~ w_so2  42.908    0.220
+288  COLL =~ w_so2  41.603    0.215
+
+Residual correlations above .10: 66 of 378 
+   item1 item2 resid_cor
+41 w_id2 w_pe3    -0.326
+15  awa1 w_id2     0.267
+30 w_id2 w_pe1    -0.263
+16  awa2 w_id2     0.261
+40 w_id1 w_pe3    -0.257
+10 coll2 w_id2     0.248
+9  coll1 w_id2     0.242
+59 w_id2 w_so4    -0.241
+58 w_id1 w_so4    -0.229
+11 coll3 w_id2     0.210
+24 w_id2 w_lh3    -0.210
+61 w_so2 w_so4    -0.208
+39  awa2 w_pe3    -0.206
+8   awa2 w_id1     0.189
+38  awa1 w_pe3    -0.189

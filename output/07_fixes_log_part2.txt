@@ -1,0 +1,38 @@
+
+=== 6. Sensitivity models (same 260 people) ===
+                        model     a      b      c indirect   total chisq  df
+1          Revised main model 0.427 -0.306 0.0502   -0.130 -0.0802  1563 928
+2         Original categories 0.431 -0.311 0.0624   -0.134 -0.0716  1592 928
+3 One shared pair correlation 0.427 -0.304 0.0496   -0.130 -0.0802  1566 931
+4              Each pair free 0.427 -0.305 0.0499   -0.130 -0.0803  1540 912
+5  Old links instead of pairs 0.428 -0.325 0.0575   -0.139 -0.0815  1493 929
+6          No usage frequency 0.432 -0.324 0.0221   -0.140 -0.1176  1503 887
+7   Old model (first version) 0.427 -0.323 0.0572   -0.138 -0.0810  1488 931
+8        Numeric answers, MLR 0.387 -0.296 0.0405   -0.115 -0.0740  2089 928
+  cfi_scaled rmsea_scaled cfi_robust rmsea_robust   srmr admissible
+1      0.948       0.0514         NA           NA 0.0843       TRUE
+2      0.947       0.0526         NA           NA 0.0846       TRUE
+3      0.948       0.0513         NA           NA 0.0843       TRUE
+4      0.948       0.0516         NA           NA 0.0829      FALSE
+5      0.954       0.0484         NA           NA 0.0825       TRUE
+6      0.952       0.0518         NA           NA 0.0831       TRUE
+7      0.954       0.0481         NA           NA 0.0825       TRUE
+8         NA           NA      0.842       0.0718 0.0718      FALSE
+                                      note
+1                                         
+2                                         
+3                                         
+4                                         
+5                                         
+6                                         
+7                                         
+8 fit on a different scale; not comparable
+
+=== 7. Descriptives, all on the 260 users ===
+                group mean_worry_users mean_worry_all422 ever_shared_users
+          Identifiers             3.44              3.48             0.360
+   Health / lifestyle             2.44              2.64             0.627
+      Personal traits             1.91              2.09             0.687
+ Living circumstances             2.43              2.52             0.615
+credentials: worry (users) 4.57  ever shared 0.12 ; job/education ever shared 0.83 
+usage frequency vs collection concern (Spearman): -0.091 

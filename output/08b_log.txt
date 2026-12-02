@@ -1,0 +1,16 @@
+This is lavaan 0.7-3
+lavaan is FREE software! Please report any bugs.
+max difference nlminb vs BFGS on full data: 1.36e-06 
+refitting 244 failed draws with BFGS
+after retry -- failed: 0  converged but not admissible: 28  clean: 972 
+      param estimate all_lo  all_hi clean_lo clean_hi
+        a_u   0.4710  0.296  0.6441    0.296   0.6458
+        b_u  -0.3081 -0.493 -0.1556   -0.494  -0.1559
+        c_u   0.0559 -0.124  0.2474   -0.124   0.2441
+ indirect_u  -0.1451 -0.255 -0.0638   -0.256  -0.0627
+    total_u  -0.0893 -0.256  0.0745   -0.255   0.0740
+        a_s   0.4267  0.284  0.5436    0.285   0.5451
+        b_s  -0.3057 -0.453 -0.1564   -0.454  -0.1559
+        c_s   0.0502 -0.109  0.2133   -0.110   0.2120
+ indirect_s  -0.1304 -0.219 -0.0575   -0.219  -0.0575
+    total_s  -0.0802 -0.222  0.0663   -0.222   0.0662

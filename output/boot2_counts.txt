@@ -1,0 +1,1 @@
+failed 0; converged but not admissible 28; clean 972 (of 1000); 244 first-pass failures refitted with BFGS

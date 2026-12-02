@@ -1,0 +1,1 @@
+bootstrap draws that worked: 977 of 1000 (23 failed; lavaan warning). 57 of the kept draws had a nonadmissible solution.

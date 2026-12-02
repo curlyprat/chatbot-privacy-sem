@@ -1,0 +1,140 @@
+
+=== 1. Revised main model ===
+         chisq.scaled             df.scaled         pvalue.scaled 
+             1563.198               928.000                 0.000 
+           cfi.scaled            tli.scaled          rmsea.scaled 
+                0.948                 0.947                 0.051 
+rmsea.ci.lower.scaled rmsea.ci.upper.scaled            cfi.robust 
+                0.047                 0.056                    NA 
+           tli.robust          rmsea.robust rmsea.ci.lower.robust 
+                   NA                    NA                    NA 
+rmsea.ci.upper.robust                  srmr 
+                   NA                 0.084 
+admissible: TRUE  smallest residual-matrix eigenvalue: 0.323 
+         lhs op   rhs    label est.std    se pvalue ci.lower ci.upper
+73      COLL  ~  freq           -0.101 0.069  0.144   -0.237    0.034
+74     WORRY  ~  COLL        a   0.427 0.058  0.000    0.313    0.541
+75     WORRY  ~  freq           -0.043 0.058  0.451   -0.156    0.069
+76     SHARE  ~ WORRY        b  -0.306 0.070  0.000   -0.442   -0.169
+77     SHARE  ~  COLL        c   0.050 0.067  0.452   -0.081    0.181
+78     SHARE  ~  freq            0.323 0.053  0.000    0.219    0.426
+402 indirect :=   a*b indirect  -0.130 0.036  0.000   -0.202   -0.059
+403    total := c+a*b    total  -0.080 0.063  0.203   -0.204    0.043
+ COLL WORRY SHARE 
+0.010 0.188 0.201 
+
+Matched worry-sharing residual correlations (one per data group):
+   label    est ci.lower ci.upper pvalue
+53   rid -0.677   -0.930   -0.424  0.000
+54   rid -0.677   -0.930   -0.424  0.000
+55   rid -0.677   -0.930   -0.424  0.000
+56   rid -0.677   -0.930   -0.424  0.000
+57   rid -0.677   -0.930   -0.424  0.000
+58   rlh -0.419   -0.614   -0.225  0.000
+59   rlh -0.419   -0.614   -0.225  0.000
+60   rlh -0.419   -0.614   -0.225  0.000
+61   rlh -0.419   -0.614   -0.225  0.000
+62   rlh -0.419   -0.614   -0.225  0.000
+63   rpe -0.287   -0.484   -0.091  0.004
+64   rpe -0.287   -0.484   -0.091  0.004
+65   rpe -0.287   -0.484   -0.091  0.004
+66   rpe -0.287   -0.484   -0.091  0.004
+67   rpe -0.287   -0.484   -0.091  0.004
+68   rso -0.406   -0.549   -0.264  0.000
+69   rso -0.406   -0.549   -0.264  0.000
+70   rso -0.406   -0.549   -0.264  0.000
+71   rso -0.406   -0.549   -0.264  0.000
+72   rso -0.406   -0.549   -0.264  0.000
+     lhs   est.std
+1   COLL 0.78-0.90
+2  SHARE 0.86-0.96
+3   S_ID 0.67-0.94
+4   S_LH 0.82-0.90
+5   S_PE 0.87-0.88
+6   S_SO 0.74-0.89
+7  WORRY 0.82-0.96
+8   W_ID 0.64-0.93
+9   W_LH 0.81-0.90
+10  W_PE 0.78-0.87
+11  W_SO 0.69-0.86
+Residual correlations above .10: 209 of 946 
+
+=== 2. Sample polychoric matrix ===
+smallest eigenvalue of the 260-user polychoric matrix: -0.06 
+
+=== 2b. Robust fit of each part, 260 users ===
+part_c smallest eigenvalue: 0.016 
+part_s smallest eigenvalue: 0.054 
+                 chisq.scaled df.scaled pvalue.scaled cfi.scaled tli.scaled
+concern_24_items      741.013       247             0      0.941      0.934
+sharing_20_items      535.139       166             0      0.962      0.957
+                 rmsea.scaled rmsea.ci.lower.scaled rmsea.ci.upper.scaled
+concern_24_items        0.088                 0.081                 0.095
+sharing_20_items        0.093                 0.084                 0.101
+                 cfi.robust tli.robust rmsea.robust rmsea.ci.lower.robust
+concern_24_items      0.753      0.724        0.158                 0.147
+sharing_20_items      0.854      0.833        0.137                 0.120
+                 rmsea.ci.upper.robust  srmr
+concern_24_items                 0.169 0.093
+sharing_20_items                 0.153 0.067
+
+=== 3. Concern measures: users vs everyone else ===
+
+Scaled and Shifted Chi-Squared Difference Test (method = "satorra.2000")
+
+lavaan->lavTestLRT():  
+   lavaan NOTE: The "Chisq" column contains standard test statistics, not the 
+   robust test that should be reported per model. A robust difference test is 
+   a function of two standard (not robust) statistics.
+
+      Df AIC BIC  Chisq Chisq diff    RMSEA Df diff Pr(>Chisq)  
+conf 494         1178.8                                         
+thr  546         1202.9     69.371 0.000000      52    0.05397 .
+scal 568         1227.9     24.968 0.025578      22    0.29861  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+                    chisq.scaled df.scaled cfi.scaled rmsea.scaled cfi.robust
+configural              1330.965       494      0.942        0.090         NA
+thresholds              1410.952       546      0.940        0.087         NA
+thresholds_loadings     1409.094       568      0.942        0.084         NA
+                    rmsea.robust
+configural                    NA
+thresholds                    NA
+thresholds_loadings           NA
+group sizes: 162 260 
+
+=== 4. Reversed a arrow ===
+chi-square main / reversed: 1563.2 / 1563.2  df: 928 / 928 
+             lhs    rhs        label est.std ci.lower ci.upper pvalue
+73         WORRY   freq               -0.087   -0.213    0.040  0.179
+74          COLL  WORRY           a2   0.426    0.312    0.539  0.000
+75          COLL   freq               -0.064   -0.185    0.057  0.298
+76         SHARE  WORRY            b  -0.306   -0.442   -0.169  0.000
+77         SHARE   COLL            c   0.050   -0.081    0.181  0.452
+78         SHARE   freq                0.323    0.219    0.426  0.000
+402 indirect_rev   a2*c indirect_rev   0.021   -0.035    0.078  0.461
+403  total_worry b+a2*c  total_worry  -0.284   -0.411   -0.158  0.000
+
+=== 5. One overall factor vs four correlated groups ===
+first-order admissible: TRUE 
+
+Scaled and Shifted Chi-Squared Difference Test (method = "satorra.2000")
+
+lavaan->lavTestLRT():  
+   lavaan NOTE: The "Chisq" column contains standard test statistics, not the 
+   robust test that should be reported per model. A robust difference test is 
+   a function of two standard (not robust) statistics.
+
+      Df AIC BIC  Chisq Chisq diff   RMSEA Df diff Pr(>Chisq)    
+fo   897         1467.5                                          
+main 928         1708.9     83.085 0.16157      31  1.203e-06 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+domain model admissible: TRUE 
+    lhs  rhs est.std ci.lower ci.upper pvalue p_holm
+74 S_ID W_ID  -0.188   -0.394    0.017  0.072  0.072
+77 S_LH W_LH  -0.327   -0.458   -0.196  0.000  0.000
+80 S_PE W_PE  -0.303   -0.438   -0.169  0.000  0.000
+83 S_SO W_SO  -0.319   -0.461   -0.178  0.000  0.000
+
+=== 6. Sensitivity models (same 260 people) ===

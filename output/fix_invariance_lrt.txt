@@ -1,0 +1,14 @@
+
+Scaled and Shifted Chi-Squared Difference Test (method = "satorra.2000")
+
+lavaan->lavTestLRT():  
+   lavaan NOTE: The "Chisq" column contains standard test statistics, not the 
+   robust test that should be reported per model. A robust difference test is 
+   a function of two standard (not robust) statistics.
+
+      Df AIC BIC  Chisq Chisq diff    RMSEA Df diff Pr(>Chisq)  
+conf 494         1178.8                                         
+thr  546         1202.9     69.371 0.000000      52    0.05397 .
+scal 568         1227.9     24.968 0.025578      22    0.29861  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1

@@ -1,0 +1,12 @@
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+# large fitted models; the scripts rebuild them
+output/cfa_fits.rds
+output/sem_fit.rds
+output/q*.rds
+output/fix_main.rds
+# bootstrap working files
+output/boot2_chunks/
+output/boot2_draws.rds

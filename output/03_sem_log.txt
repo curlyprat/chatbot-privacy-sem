@@ -1,0 +1,59 @@
+This is lavaan 0.7-2
+lavaan is FREE software! Please report any bugs.
+Users: 260 
+Missing sharing answers per item:
+s_id1 s_id2 s_id3 s_id4 s_id5 s_lh1 s_lh2 s_lh3 s_lh4 s_lh5 s_pe1 s_pe2 s_pe3 
+    0     0     0     0     0     0     0     0     0     0     0     0     0 
+s_pe4 s_pe5 s_so1 s_so2 s_so3 s_so4 s_so5 
+    0     0     0     0     0     0     0 
+
+Sharing answer counts (1 = never ... 5 = always):
+  s_id1 s_id2 s_id3 s_id4 s_id5 s_lh1 s_lh2 s_lh3 s_lh4 s_lh5 s_pe1 s_pe2 s_pe3
+1   187   229   106    85   225    76    99    45   122   143   113    86    50
+2    39    17    66    51    14    46    44    35    52    50    53    42    40
+3    19     4    43    62     5    71    50    71    37    36    32    50    51
+4     8     7    30    31     9    38    37    65    25    17    28    47    61
+5     7     3    15    31     7    29    30    44    24    14    34    35    58
+  s_pe4 s_pe5 s_so1 s_so2 s_so3 s_so4 s_so5
+1    65    93   100   129    44   122   105
+2    41    51    44    50    30    34    39
+3    53    57    56    41    65    37    50
+4    56    28    36    22    68    33    37
+5    45    31    24    18    53    34    29
+
+  1   2   3   4   5 
+ 21  32  62  17 128 
+         chisq.scaled             df.scaled         pvalue.scaled 
+             1510.010               931.000                 0.000 
+           cfi.scaled            tli.scaled          rmsea.scaled 
+                0.953                 0.953                 0.049 
+rmsea.ci.lower.scaled rmsea.ci.upper.scaled                  srmr 
+                0.044                 0.053                 0.083 
+n used: 260 
+         lhs op   rhs    label est.std    se pvalue ci.lower ci.upper
+56     WORRY  ~  COLL        a   0.432 0.055  0.000    0.323    0.540
+57     SHARE  ~ WORRY        b  -0.329 0.070  0.000   -0.466   -0.192
+58     SHARE  ~  COLL        c   0.070 0.063  0.269   -0.054    0.193
+59     SHARE  ~  freq            0.347 0.055  0.000    0.239    0.456
+400 indirect :=   a*b indirect  -0.142 0.037  0.000   -0.215   -0.069
+401    total := c+a*b    total  -0.072 0.059  0.219   -0.188    0.043
+WORRY SHARE 
+0.186 0.214 
+       lhs op   rhs     mi sepc.all
+1798  W_ID ~~ WORRY 61.038   -1.084
+1785  COLL ~~  W_ID 61.035    0.519
+1103 w_id3 ~~ s_id3 44.029   -0.869
+593   W_SO =~ s_so1 40.712   -0.139
+637  WORRY =~ s_so1 39.633   -0.135
+773   S_SO =~ w_pe1 39.420    0.179
+515   W_LH =~ s_so1 39.314   -0.138
+656   S_ID =~ w_pe1 39.033    0.185
+476   W_ID =~ s_so1 38.602   -0.143
+554   W_PE =~ s_so1 38.235   -0.135
+812  SHARE =~ w_pe1 38.214    0.172
+695   S_LH =~ w_pe1 37.923    0.174
+1757 s_pe3 ~~ s_pe4 36.551    0.727
+734   S_PE =~ w_pe1 36.372    0.170
+402   COLL =~ w_id1 33.324    0.262
+Warning message:
+package ‘lavaan’ was built under R version 4.6.1 

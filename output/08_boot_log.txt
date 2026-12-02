@@ -1,0 +1,34 @@
+This is lavaan 0.7-3
+lavaan is FREE software! Please report any bugs.
+draws 51 - 100 done at 7.154839 mins 
+draws 101 - 150 done at 14.73069 mins 
+draws 151 - 200 done at 21.18635 mins 
+draws 201 - 250 done at 26.85956 mins 
+draws 251 - 300 done at 33.09798 mins 
+draws 301 - 350 done at 38.83765 mins 
+draws 351 - 400 done at 45.06734 mins 
+draws 401 - 450 done at 51.10228 mins 
+draws 451 - 500 done at 56.26795 mins 
+draws 501 - 550 done at 1.06448 hours 
+draws 551 - 600 done at 1.168553 hours 
+draws 601 - 650 done at 1.270397 hours 
+draws 651 - 700 done at 1.387049 hours 
+draws 701 - 750 done at 1.495509 hours 
+draws 751 - 800 done at 1.595752 hours 
+draws 801 - 850 done at 1.677437 hours 
+draws 851 - 900 done at 1.78097 hours 
+draws 901 - 950 done at 1.858005 hours 
+draws 951 - 1000 done at 1.948549 hours 
+Time difference of 1.948549 hours
+failed: 244  converged but not admissible: 13  clean: 743 
+      param estimate all_lo  all_hi clean_lo clean_hi
+        a_u   0.4710  0.293  0.6444    0.294   0.6451
+        b_u  -0.3081 -0.495 -0.1555   -0.495  -0.1561
+        c_u   0.0559 -0.125  0.2439   -0.125   0.2409
+ indirect_u  -0.1451 -0.255 -0.0637   -0.256  -0.0631
+    total_u  -0.0893 -0.258  0.0679   -0.257   0.0686
+        a_s   0.4267  0.281  0.5459    0.282   0.5460
+        b_s  -0.3057 -0.455 -0.1566   -0.456  -0.1566
+        c_s   0.0502 -0.111  0.2127   -0.111   0.2118
+ indirect_s  -0.1304 -0.219 -0.0575   -0.219  -0.0575
+    total_s  -0.0802 -0.230  0.0625   -0.231   0.0625

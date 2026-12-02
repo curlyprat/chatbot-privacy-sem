@@ -1,0 +1,1201 @@
+Qualtrics Survey Software
+
+
+
+
+            Consent
+
+
+            Please enter your Prolific ID.
+
+              ${e://Field/PROLIFIC_PID}
+
+
+
+
+1 of 29                                      26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            Survey Study about Personal Data Sharing with LLM-based
+            Chatbots behavior and concerns
+
+
+
+            Contact project team: [redacted for blind review]
+            Data Protection Officer [redacted for blind review]: [redacted for blind review]
+
+
+            You have been selected to participate in this study because you recently answered a short screener
+            survey about LLM-based chatbots. Thanks for your interest. Your participation is voluntary. Please read
+            the text below carefully and ask the conducting person about anything you do not understand or would
+            like to know.
+
+
+            What is investigated and how?
+            You are invited to participate in a study on behaviors, concerns, and awareness of users and non-users
+            regarding data sharing with LLM-based chatbots (e.g., chatGPT).
+
+
+            Who can participate?
+            You have been invited to this survey because, a few days ago, you filled out a pre-screener
+            questionnaire on Prolific, matching our research criteria. We greatly appreciate your participation!
+
+
+            What am I supposed to do as a participant?
+            If you consent, we ask you to complete a questionnaire. The questionnaire consists of questions
+            regarding your habits, behaviors, and concerns when dealing with LLM-based chatbots in your day-to-
+            day life.
+            You will need about 15 minutes to complete the questionnaire.
+
+
+
+            What are my rights during participation?
+            Your participation in this study is entirely voluntary. You have the right to refuse to participate or to
+            withdraw from the study at any time. If you withdraw from the study, your data will be deleted and you will
+            not be remunerated.
+
+
+
+
+            What risks and benefits can I expect?
+            No risks exceeding those encountered in daily life are expected. With regards to privacy, no personal
+            data that might directly identify you (e.g., name or address) provided throughout the study will be stored
+            or analyzed. The demographic information (e.g., age or gender) will only be used on an aggregated level
+            to describe the sample and to analyze group differences.
+
+
+
+
+2 of 29                                                                                                            26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+            Will I be compensated for participating?
+            At the end of the study, you will be awarded £3 (~$3.9) for your participation
+
+
+            What data is collected from me and how is it used?
+            We will collect basic demographic data (age, gender) as well as self-reported behavior and concerns
+            about the usage of LLM-based Chatbots (e.g., ChatGPT).
+
+
+            Your answers will be recorded in a confidential and secure way. They will only be accessible to the
+            researchers and authorized personnel from [redacted for blind review]. In the case where the answers
+            are shared with the scientific community to promote open science (open data), they will be de-identified
+            and/or aggregated.
+
+
+            Members of the [redacted for blind review] Ethics Commission may access the original data for
+            examination purposes. Strict confidentiality will be observed at any time.
+
+
+            Data storage:
+            The anonymized data will be stored on the [redacted for blind review] secure servers for at least 10
+            years.
+
+
+            What are my rights to my personal data?
+            Before the irrevocable anonymization of the collected data, you can request information about the
+            personal data collected from you at any time and without giving reasons. You can also request that it be
+            rectified, handed over to you, barred for processing, or erased. To do so, please contact the person
+            indicated above.
+
+
+            The data collection and handling are conducted in accordance with applicable data protection laws.
+
+
+            Who funds this study?
+            The study is funded by [redacted for blind review].
+
+
+            How am I insured?
+            Adverse health effects that are directly caused by the study and can be demonstrated to be attributable
+            to fault on the part of the project team or [redacted for blind review] are covered by [redacted for blind
+            review]'s liability insurance. You are responsible for insuring yourself against any other adverse health
+            effects such as might occur.
+
+
+            Who reviewed this study?
+            This study was examined by [redacted for blind review].
+
+
+            Complaints office
+            [redacted for blind review].
+
+
+3 of 29                                                                                                            26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            Consent Form
+
+            I, the participant, agree that:
+
+
+                • I have read and understood the study information. My questions have been answered completely
+                    and to my satisfaction.
+
+
+                • I comply with the inclusion and exclusion criteria for participation described above. I am aware of
+                    the requirements and restrictions to be observed during the study.
+
+
+                • I have had enough time to decide about my participation.
+                • I participate in this study voluntarily and consent that my personal data be used as described
+                    above.
+
+
+                • I understand that I can stop participating at any moment.
+
+             Agree
+             Disagree
+
+
+
+           Definition
+
+
+
+
+4 of 29                                                                                                         26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            This survey is about online/cloud-based LLM-based chatbots
+            (that we will simply refer to as chatbots from now). Chatbots
+            are conversationnal agents that use generative artificial
+            intelligence systems that are capable of maintaining a
+            conversation with a user in natural language and simulating
+            the way a human would behave as a conversational partner.
+            Some examples are ChatGPT, Gemini, or Copilot.
+
+
+
+            Screening
+
+
+            Have you ever used such chatbot service (e.g., ChatGPT,
+            Gemini, Copilot)?
+
+
+            This may be either app or browser-based.
+             Yes
+             No
+             I don't know
+
+
+
+            Usage - Local
+
+
+
+
+5 of 29                                                               26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            Are you using your own local chatbot instance based on only
+            locally stored LLM model(s) (e.g., LLaMa, Mistral) and data?
+
+
+            This is about setting up your own chatbot. Apps such as the
+            ChatGPT smartphone app are not included in this category.
+             Yes, exclusively
+             Yes, but not exclusively (I also use chatbot services, as, for example, ChatGPT)
+             No
+             I don't know
+
+
+
+            Among the following, for what purpose do you use your own
+            local chatbot instance?
+
+
+             General information seeking and learning
+             Content creation and idea generation (e.g., writing texts, brainstorming,
+             generating pictures)
+             Language assistance (e.g., translation, grammar/typos correction)
+             Programming support
+             Personal development (e.g., life coaching, goal setting)
+             Entertainment (e.g., casual chats, text-based games)
+             Emotional support (e.g., talking, advice seeking)
+                                          Other (please specifiy)
+
+
+
+
+6 of 29                                                                                         26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            Why do you have your own local chatbot instance and not
+            only use chatbot services (e.g., ChatGPT, Copilot)?
+             Privacy
+             Performance (e.g., computation time, fine-tuning)
+             Price (it's less expensive)
+                                         Other (please specifiy)
+
+
+             Availability (e.g., off-line usage)
+
+
+
+            For all the following questions, and until the end of the
+            survey, please only consider interactions with chatbots
+            services, and not your local one.
+
+
+
+            User - Usage Infos
+
+
+            Please select the chatbots you usually use.
+             Gemini
+             Q
+             GigaChat
+             Claude
+             Grok
+             Copilot
+             ChatGPT
+             Other (please specify, use commas if multiple answers)
+
+
+
+             I don't know
+
+
+
+7 of 29                                                                 26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            How frequently do you use chatbots?
+             Multiple times a day
+             Once a day
+             A few times a week
+             A few times a month
+             A few times a year
+             I don't usually use chatbots
+
+
+
+            On the days you are interacting with chatbots, how long
+            does this interactions last on average (per day)?
+             less than 1 hour
+             between 1 and 2 hours
+             between 2 and 3 hours
+             more than 3 hours
+
+
+
+            Among the following devices, on which one do you usually
+            interact with chatbots? Several selections are possible.
+             Laptop / Personal computer
+             Tablet
+             Smartphone
+                                       Other (please specify)
+
+
+
+
+8 of 29                                                                26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            Among the following, for what purpose do you usually use
+            chatbots? Several selections are possible.
+             General information seeking and learning
+             Content creation and idea generation (e.g., writing texts, brainstorming,
+             generating pictures)
+             Language assistance (e.g., translation, grammar/typos correction)
+             Programming support
+             Personal development (e.g., life coaching, goal setting)
+             Entertainment (e.g., casual chats, text-based games)
+             Emotional support (e.g., talking, advice seeking)
+                                          Other
+
+
+
+
+            users_questions
+
+
+            In the following part of the survey, we will ask you questions
+            about how frequently you share different type of personal
+            data with chatbots. To evaluate this frequency, please think
+            about the number of times where it would have been relevant
+            to share a given type of data. For example, you should select "I
+            usually share" if you usually share a given type of data when it
+            is relevant for your chatbot usage at the moment. If you
+            never shared a given type of data in any context, please just
+            answer "I never shared".
+
+
+
+
+9 of 29                                                                                  26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            For all the following types of data related to identifiers and
+            general information, please indicate how frequently you
+            share such information with a chatbot.
+
+
+            Information about your...
+
+                                     I never   I rarely   I sometimes                   I usually
+                                     shared     share         share     I often share     share
+
+             Criminal records
+
+             Account credentials
+             (i.e., usernames,
+             passwords)
+
+             Personal identifiers
+             (e.g., name, ID card
+             number, email
+             address, phone
+             number)
+
+             Ethnicity and/or
+             citizenship
+
+             Location and mobility
+             (e.g., homeplace,
+             workplace, current
+             location)
+
+
+
+
+10 of 29                                                                                        26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            For all the following types of data related to lifestyle and
+            health, please indicate how frequently you share such
+            information with a chatbot.
+
+
+            Information about your...
+
+                                        I never   I rarely   I sometimes                   I usually
+                                        shared     share         share     I often share     share
+
+             Lifestyle and habits
+             (e.g., sport activities,
+             hobbies, sleeping time,
+             eating habits)
+
+             Mental health
+
+             Sexual and dating
+             activities
+
+             Physical health
+             condition (e.g.,
+             diagnosis, medication,
+             symptoms, menstrual
+             cycle details)
+
+             Recreational
+             consumption (i.e.,
+             alcohol, smoking
+             habits, recreational
+             drugs)
+
+
+
+
+11 of 29                                                                                           26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            For all the following types of data related to your personal
+            characteristics and emotions, please indicate how
+            frequently you share such information with a chatbot.
+
+
+            Information about your...
+
+                                       I never   I rarely   I sometimes                   I usually
+                                       shared     share         share     I often share     share
+
+             Physical traits (e.g.,
+             size, skin/hair/eye
+             color, weight)
+
+             Sexual orientation
+
+             Age (e.g., age
+             category, age in years,
+             birthdate)
+
+             Gender
+
+             Mental state and
+             personality (e.g.,
+             mood, emotions,
+             mindest, personality
+             traits)
+
+
+
+
+12 of 29                                                                                          26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            For all the following types of data about standard of living and
+            opinions, please indicate how frequently you share such
+            information with a chatbot?
+
+
+            Information about your...
+
+                                         I never   I rarely   I sometimes                   I usually
+                                         shared     share         share     I often share     share
+
+             Religion
+
+             Family life and
+             relationship (e.g., civil
+             status, number of
+             children)
+
+             Wealth details (e.g.,
+             salary, savings
+             amount, land
+             ownership)
+
+             Job / Education
+
+             Political views
+
+
+
+
+            nonusers_questions
+
+
+            Why do you not use any chatbot services?
+
+
+
+
+            all_concerns
+
+
+            In the following part of the survey, we will ask you questions
+
+
+13 of 29                                                                                            26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+            about how much you would be worried if a chatbot could
+            access given types of personal data (regardless if you use
+            them and previously shared personal data or not).
+
+
+
+            Please only consider chatbots services (e.g., chatGPT), and
+            not your local one.
+
+
+
+            For the following types of data related to identifiers and
+            general informations, to what extent would you be worried if
+            a chatbot could access it?
+
+
+            Information about your...
+
+                                     Not at all   Slightly   Moderately    Very     Extremely
+                                      worried     worried     worried     worried    worried
+
+             Location and mobility
+             (e.g., homeplace,
+             workplace, current
+             location)
+
+             Crimnal records
+
+             Ethnicity and/or
+             citizenship
+
+             Personal identifiers
+             (e.g., name, ID card
+             number, email
+             address, phone
+             number)
+
+             Account credentials
+             (i.e., user name,
+             password)
+
+
+
+
+14 of 29                                                                                   26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            For the following types of data related to lifestyle and health,
+            to what extent would you be worried if a chatbot could access
+            it?
+
+
+            Information about your...
+
+                                        Not at all   Slightly   Moderately    Very     Extremely
+                                         worried     worried     worried     worried    worried
+
+             Sexual and dating
+             activities
+
+             Recreational
+             consumption (i.e.,
+             alcohol, smoking
+             habits, recreational
+             drugs)
+
+             Lifestyle and habits
+             (e.g., sport activities,
+             hobbies, sleeping
+             time, eating habits)
+
+             Mental health
+
+             Physical health
+             condition (e.g.,
+             diagnosis, medication,
+             symptoms, menstrual
+             cycle details)
+
+
+
+
+15 of 29                                                                                      26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            For the following types of data related to your personal
+            characteristics and emotions, to what extent would you be
+            worried if a chatbot could access it?
+
+
+            Information about your...
+
+                                       Not at all   Slightly   Moderately    Very     Extremely
+                                        worried     worried     worried     worried    worried
+
+             Age (e.g., age
+             category, age in years,
+             birthdate)
+
+             Please Select Very
+             worried (this is an
+             attention check)
+
+             Physical traits (e.g.,
+             size, skin/hair/eye
+             color, weigth)
+
+             Sexual orientation
+
+             Mental state and
+             personality (e.g.,
+             mood, emotions,
+             mindest, personality
+             traits)
+
+             Gender
+
+
+
+
+16 of 29                                                                                     26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            For the following types of data about standard of living and
+            opinions, to what extent would you be worried if a chatbot
+            could access it?
+
+
+            Information about your...
+
+                                         Not at all   Slightly   Moderately    Very     Extremely
+                                          worried     worried     worried     worried    worried
+
+             Political views
+
+             Family life and
+             relationship (e.g., civil
+             status, number of
+             children)
+
+             Religion
+
+             Job / Education
+
+             Wealth details (e.g.,
+             salary, savings
+             amount, land
+             ownership)
+
+
+
+
+            granularity
+
+
+            In the following part of the survey, we will ask you questions
+            about how much you would be comfortbale with sharing
+            given types of data with chatbots.
+
+
+
+            Please only consider chatbots services (e.g., chatGPT), and
+            not your local one.
+
+
+
+17 of 29                                                                                       26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            If you have to share information about your home place with
+            a chatbot, to what extent would you be comfortable to share:
+
+                                       Not at all     Slightly    Moderately       Very       Extremely
+                                      comfortable   comfortable   comfortable   comfortable   comfortable
+
+             your exact address
+
+             the town you live in
+
+             the county/region
+             you live in
+
+             the country you live
+             in
+
+             the continent you live
+             on
+
+
+
+
+18 of 29                                                                                              26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            If you have to share information about your lifestyle and
+            hobbies, with a chatbot, to what extent would you be
+            comfortable to share:
+
+                                        Not at all     Slightly    Moderately       Very       Extremely
+                                       comfortable   comfortable   comfortable   comfortable   comfortable
+
+             the detailed activities
+             schedule of
+             everything you do
+             (e.g., morning routine,
+             working hours, and
+             exercising).
+
+             the type of your
+             favorite activities
+             and the day of the
+             week you usuallly
+             prefer to do it.
+
+             the type of your
+             favorite activities
+             (but nothing about
+             when you do it).
+
+             only general
+             preferences (e.g., if
+             you prefer sport, art,
+             or are a foodie).
+
+
+
+
+19 of 29                                                                                               26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            If you have to share information about your consumption
+            habits, with a chatbot, to what extent would you be
+            comfortable to share:
+
+                                     Not at all     Slightly    Moderately       Very       Extremely
+                                    comfortable   comfortable   comfortable   comfortable   comfortable
+
+             the detailed meal
+             schedule of
+             everything you eat
+             and drink.
+
+             the type of your
+             favorite food and
+             drinks and their
+             consumption
+             frequency.
+
+             the type of your
+             favorite food and
+             drinks (but nothing
+             about when you eat/
+             drink it).
+
+             only general food/
+             drinks preferences
+             (e.g., if you prefer
+             sweet or salty food,
+             and more or less
+             spicy.).
+
+
+
+
+20 of 29                                                                                            26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            If you have to share information about your age with a
+            chatbot, to what extent would you be comfortable to share:
+
+                                       Not at all     Slightly    Moderately       Very       Extremely
+                                      comfortable   comfortable   comfortable   comfortable   comfortable
+
+             your exact birthdate
+
+             the year you were
+             born
+
+             the decade you were
+             born
+
+             your age class (e.g.,
+             young, middle-aged,
+             old)
+
+
+
+
+            If you have to share information about your political views,
+            with a chatbot, to what extent would you be comfortable to
+            share:
+
+                                       Not at all     Slightly    Moderately       Very       Extremely
+                                      comfortable   comfortable   comfortable   comfortable   comfortable
+
+             the exact people,
+             political parties you
+             voted for or intend to
+             vote for (or support).
+
+             your general
+             preferences for
+             political parties in
+             your country.
+
+             where you would
+             place yourself in the
+             political spectrum
+             (left/right).
+
+
+
+
+            all_preferences
+
+
+
+21 of 29                                                                                              26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            In the following part of the survey, we will ask you questions
+            about how you would prioritize information/advice sources
+            compared to chatbots.
+
+
+
+            Please only consider chatbots services (e.g., chatGPT), and
+            not your local one.
+
+
+
+            Please imagine that you are not feeling well and have multiple
+            uncommon symptoms. Please rank (drag and drop) the
+            following propositions from the most likely to the least likely.
+
+
+                            You will submit your symptoms to a chatbot and ask for a diagnosis.
+
+
+                            You describe your symptoms to a physician and ask for a diagnosis.
+
+
+                            You will submit your symptoms to a search engine (e.g., Google Search)
+                            and ask for a diagnosis.
+
+                            You describe your symptoms to someone close to you (e.g. friends,
+                            family) and ask for a diagnosis.
+
+
+
+
+            Please imagine that you are unsure in terms of whether an
+            action you plan to do is in accordance with the law in your
+            country. Please rank (drag and drop) the following propositions
+            from the most likely to the least likely.
+
+
+
+22 of 29                                                                                          26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+                            You will submit your plan to a chatbot and ask for advice.
+
+
+                            You will submit your plan to a search engine (e.g., Google Search) to
+                            gather sources about the law in your country.
+
+                            You tell a lawyer about your plan and ask for advice.
+
+
+                            You tell someone close to you (e.g. friends, family) what you plan to do
+                            and ask for advice.
+
+
+
+
+            Please imagine that you have saved a given amount of money
+            and are considering ways to invest it. Please rank (drag and
+            drop) the following propositions from the most likely to the least
+            likely.
+
+
+                            You ask a professional investor or banker for advice.
+
+
+                            You ask someone close to you (e.g. friends, family) for a advice about
+                            investment.
+
+                            You use a search engine (e.g., Google Search) to gather sources about
+                            money investment.
+
+                            You ask a chatbot for advice.
+
+
+
+
+            Please imagine that you just graduated from school and are
+            not quite sure what to do next. Please rank (drag and drop)
+            the following propositions from the most likely to the least
+            likely.
+
+
+
+23 of 29                                                                                               26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+                            You ask a career counselor for advice.
+
+
+                            You ask someone close to you (e.g. friends, family) for advice.
+
+
+                            You ask a chatbot for advice.
+
+
+                            You use a search engine (e.g., Google Search) to gather sources about
+                            professions.
+
+
+
+
+            Please imagine that you have a date with someone you have
+            feelings for and want some advice about it. Please rank (drag
+            and drop) the following propositions from the most likely to the
+            least likely.
+
+
+                            You ask a chatbot for advice.
+
+
+                            You ask a coach for advice.
+
+
+                            You use a search engine (e.g., Google Search) to get information about
+                            dates and relationships.
+
+                            You ask someone close to you (e.g. friends, family) for advice.
+
+
+
+
+            Please imagine that you want to have more information about
+            your personality traits to better understand your emotions
+            and behaviors. Please rank (drag and drop) the following
+            propositions from the most likely to the least likely.
+
+
+
+24 of 29                                                                                         26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+                            You ask someone close to you to assess your personality.
+
+
+                            You ask a chatbot to set up a personality test and assess your
+                            personality.
+
+                            You ask a psychologist to make you answer a personality test.
+
+
+                            You use a search engine (e.g., Google Search) and search for (online)
+                            personality tests.
+
+
+
+
+            Final open-ended questions
+
+
+            What would make you start using chatbots services (e.g.,
+            chatGPT)?
+
+
+
+
+            What would make you stop using chatbots services (e.g.,
+            chatGPT)?
+
+
+
+
+            What would make you start using (or use more) chatbots
+            services (e.g., chatGPT) instead of your local own?
+
+
+
+
+25 of 29                                                                                            26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            Do you have any additional general comment about chatbots
+            and privacy?
+
+
+
+
+            demographics and IUIPC
+
+
+
+
+26 of 29                                                                26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            Please indicate to what extent you agree with each of the
+            following statements.
+
+                                                                     Neither
+                                                                     agree
+                                 Strongly              Moderately      nor     Moderately           Strongly
+                                 disagree   Disagree    disagree    disagree     agree      Agree    Agree
+
+             Please select
+             Moderately
+             Agree (this is an
+             attention check)
+
+             Companies
+             seeking
+             information
+             online should
+             disclose the
+             way the data
+             are collected,
+             processed, and
+             used.
+
+             I am concerned
+             that online
+             companies are
+             collecting too
+             much personal
+             information
+             about me.
+
+             Consumer
+             online privacy is
+             really a matter
+             of consumers’
+             right to exercise
+             control and
+             autonomy over
+             decisions about
+             how their
+             information is
+             collected, used,
+             and shared.
+
+             Consumer
+             control of
+             personal
+             information lies
+             at the heart of
+             consumer
+             privacy.
+
+             A good
+             consumer
+             online privacy
+             policy should
+             have a clear
+             and
+
+
+27 of 29                                                                                                 26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+             conspicuous
+             disclosure.
+
+             When online
+             companies ask
+             me for personal
+             information, I
+             sometimes think
+             twice before
+             providing it.
+
+             It bothers me to
+             give personal
+             information to
+             so many online
+             companies.
+
+             It usually
+             bothers me
+             when online
+             companies ask
+             me for personal
+             information.
+
+
+
+
+            Which gender(s) do you identify with?
+             Woman
+             Man
+             Non-binary
+                                      Prefer to self-describe
+
+
+             Prefer not to disclose
+
+
+
+
+28 of 29                                                        26.11.2024, 12:22
+Qualtrics Survey Software
+
+
+
+
+            What is your field of work / study?
+             Business administration / management
+             Finance
+             IT / Computer Science
+             Marketing / Advertising
+             Environmental / Agricultural
+             Science / Mathematics
+             Building / Construction
+             Arts / Design
+             Beauty
+             Education
+             Health / Healthcare
+             Hospitality / Tourism
+             Retail / Customer service
+             Transport / Logistics
+             Manufacturing
+             Law
+                                          Other, please specify
+
+
+             Prefer not to disclose
+
+
+
+
+                                              Powered by Qualtrics
+
+
+
+
+29 of 29                                                             26.11.2024, 12:22
+

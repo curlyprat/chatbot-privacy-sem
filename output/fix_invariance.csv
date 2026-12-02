@@ -1,0 +1,4 @@
+"","chisq.scaled","df.scaled","pvalue.scaled","cfi.scaled","tli.scaled","rmsea.scaled","rmsea.ci.lower.scaled","rmsea.ci.upper.scaled","cfi.robust","tli.robust","rmsea.robust","rmsea.ci.lower.robust","rmsea.ci.upper.robust","srmr"
+"configural",1330.965,494,0,0.942,0.935,0.09,0.084,0.096,NA,NA,NA,NA,NA,0.093
+"thresholds",1410.952,546,0,0.94,0.939,0.087,0.081,0.092,NA,NA,NA,NA,NA,0.093
+"thresholds_loadings",1409.094,568,0,0.942,0.943,0.084,0.078,0.089,NA,NA,NA,NA,NA,0.093

@@ -1,0 +1,89 @@
+This is lavaan 0.7-2
+lavaan is FREE software! Please report any bugs.
+Warning message:
+package ‘lavaan’ was built under R version 4.6.1 
+Users: 260 
+Missing sharing answers per item:
+s_id1 s_id2 s_id3 s_id4 s_id5 s_lh1 s_lh2 s_lh3 s_lh4 s_lh5 s_pe1 s_pe2 s_pe3 
+    0     0     0     0     0     0     0     0     0     0     0     0     0 
+s_pe4 s_pe5 s_so1 s_so2 s_so3 s_so4 s_so5 
+    0     0     0     0     0     0     0 
+
+Sharing answer counts (1 = never ... 5 = usually):
+  s_id1 s_id2 s_id3 s_id4 s_id5 s_lh1 s_lh2 s_lh3 s_lh4 s_lh5 s_pe1 s_pe2 s_pe3
+1   187   229   106    85   225    76    99    45   122   143   113    86    50
+2    39    17    66    51    14    46    44    35    52    50    53    42    40
+3    19     4    43    62     5    71    50    71    37    36    32    50    51
+4     8     7    30    31     9    38    37    65    25    17    28    47    61
+5     7     3    15    31     7    29    30    44    24    14    34    35    58
+  s_pe4 s_pe5 s_so1 s_so2 s_so3 s_so4 s_so5
+1    65    93   100   129    44   122   105
+2    41    51    44    50    30    34    39
+3    53    57    56    41    65    37    50
+4    56    28    36    22    68    33    37
+5    45    31    24    18    53    34    29
+
+Items with merged categories (number of categories before -> after):
+  item before after
+ s_id1      5     4
+ s_id2      5     3
+ s_id5      5     3
+ w_id1      5     4
+ w_id2      5     3
+ w_pe3      5     4
+ w_pe4      5     4
+ coll1      7     6
+ coll2      7     4
+ coll3      7     5
+ coll4      7     6
+
+  1   2   3   4   5 
+ 21  32  62  17 128 
+         chisq.scaled             df.scaled         pvalue.scaled 
+             1488.120               931.000                 0.000 
+           cfi.scaled            tli.scaled          rmsea.scaled 
+                0.954                 0.954                 0.048 
+rmsea.ci.lower.scaled rmsea.ci.upper.scaled                  srmr 
+                0.043                 0.053                 0.083 
+n used: 260 
+         lhs op   rhs    label est.std    se pvalue ci.lower ci.upper
+56     WORRY  ~  COLL        a   0.427 0.057  0.000    0.315    0.539
+57     SHARE  ~ WORRY        b  -0.323 0.069  0.000   -0.459   -0.188
+58     SHARE  ~  COLL        c   0.057 0.067  0.393   -0.074    0.188
+59     SHARE  ~  freq            0.348 0.055  0.000    0.239    0.456
+383 indirect :=   a*b indirect  -0.138 0.037  0.000   -0.211   -0.065
+384    total := c+a*b    total  -0.081 0.063  0.195   -0.204    0.042
+WORRY SHARE 
+0.182 0.213 
+       lhs op   rhs     mi sepc.all
+1768  COLL ~~  W_ID 55.788    0.511
+1781  W_ID ~~ WORRY 55.788   -1.081
+1086 w_id3 ~~ s_id3 43.986   -0.861
+576   W_SO =~ s_so1 40.173   -0.139
+756   S_SO =~ w_pe1 39.154    0.179
+620  WORRY =~ s_so1 39.048   -0.134
+498   W_LH =~ s_so1 38.720   -0.137
+639   S_ID =~ w_pe1 38.696    0.185
+795  SHARE =~ w_pe1 37.925    0.172
+459   W_ID =~ s_so1 37.854   -0.143
+537   W_PE =~ s_so1 37.730   -0.135
+678   S_LH =~ w_pe1 37.647    0.174
+1740 s_pe3 ~~ s_pe4 36.156    0.726
+717   S_PE =~ w_pe1 36.075    0.170
+385   COLL =~ w_id1 33.438    0.276
+
+Bootstrapping 1000 draws...
+Warning messages:
+1: lavaan->lav_model_nvcov_bootstrap():  
+   23 bootstrap runs failed or did not converge. 
+2: lavaan->lav_model_nvcov_bootstrap():  
+   57 bootstrap runs resulted in nonadmissible solutions. 
+Time difference of 26.509 mins
+       label    est ci.lower ci.upper std.all
+56         a  0.472    0.300    0.670   0.427
+57         b -0.330   -0.516   -0.153  -0.323
+58         c  0.064   -0.114    0.247   0.057
+383 indirect -0.156   -0.280   -0.060  -0.138
+384    total -0.091   -0.252    0.079  -0.081
+Bootstrap draws that worked: 1000 of 1000 
+Monte Carlo 95% CI for indirect (unstandardized): -0.25 -0.076  estimate: -0.156 

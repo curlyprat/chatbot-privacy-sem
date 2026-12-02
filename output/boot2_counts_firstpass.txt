@@ -1,0 +1,1 @@
+failed 244; converged but not admissible 13; clean 743 (of 1000)
