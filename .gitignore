@@ -10,3 +10,4 @@ output/fix_main.rds
 # bootstrap working files
 output/boot2_chunks/
 output/boot2_draws.rds
+slides/Privacy_concerns_and_AI_chatbot_sharing.*

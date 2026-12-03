@@ -26,7 +26,7 @@ The negative H2 path holds across the sensitivity models. The measurement model 
 data/      survey answers (answers.csv), the questionnaire (Survey.pdf) and a text copy (Survey.txt)
 R/         every script, numbered in run order
 output/    result tables, logs and small .rds files the scripts write
-slides/    the presentation (.pptx and .pdf)
+slides/    the presentation (PDF)
 NOTES.md   working notes: decisions, results and the reasons behind each change
 ```
 
